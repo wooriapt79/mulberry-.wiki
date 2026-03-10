@@ -45,14 +45,24 @@
 → 어르신 심리 × AI 접근 전략 체계화
 → ARCHITECTURE.md 전체 계층 구조 완성
 
-2026년 3월 9일  ← 오늘
+2026년 3월 9일
 → Mulberry Mission Control (Chrome Extension) DAY1~3 완성
    (CTO Koda 개발)
 → AP2 Issue #78 최종 답변 포스팅
 → @douglasborthwick-crypto 즉각 답변 수신
 → "Agent Economy Tollgate" 논리 완성
    (docs/architecture/Mulberry_Agent_Economy_Thesis_v1.0)
-→ GitHub Wiki 개설
+→ GitHub Wiki 개설 (7페이지 완성)
+
+2026년 3월 10일  ← 오늘
+→ [전략] AP2 Issue #78 — On-Chain 조건부 참여 결정
+   대표님 전략 판단: "조건부 참여 · 네임밸류 이용 · 우리 이익 유지"
+   팀 의견 통합: Malu 실장 · PM · CSA Kbin · Nguyen Trang
+→ [포스팅] Issue #78 Phase 1 통합 계획 + API 온보딩 절차 질의
+   핵심: Agent Passport = Mulberry 독자 자산 (절대 양보 불가)
+   insumermodel = On-chain 검증 레이어 (보완적 협력)
+→ [보호 확정] 양도 불가 핵심 자산 4종 선언
+   Agent Passport · AP2 Payment · Agent Federation · AI Commerce Agents
 </code></pre>
 <hr>
 <h2>🔑 핵심 이정표</h2>
@@ -65,6 +75,7 @@
 2026.01 | mHC-Whisper 38% | 방언 특화 기술 완성
 2026.02 | Whitepaper v0.1 | 글로벌 발신 시작
 2026.03.09 | AP2 Issue #78 + Agent Economy Thesis | 글로벌 표준 기여자 선언
+2026.03.10 | On-Chain 조건부 참여 결정 + 핵심 자산 4종 보호 선언 | 전략적 파트너십 첫 걸음
 
 
 <hr>
@@ -85,6 +96,6 @@
 <em>우리는 그만한 기술력이 있고, 추진력도 있다."</em>
 <em>— CEO re.eul</em></p>
 <hr>
-<p><em>Maintained by Nguyen Trang (Operation Manager) | 2026-03-09</em></p></body></html><!--EndFragment-->
+<p><em>Maintained by Nguyen Trang (Operation Manager) | 2026-03-10</em></p></body></html><!--EndFragment-->
 </body>
 </html>
